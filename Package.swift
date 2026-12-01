@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "iOSSplitSuite",
-            url: "https://cdn.split.io/ios-suite/iOSSplitSuite_2.7.0.zip",
-            checksum: "d6b7ba8dc6f6ec6cb38964b40ecd0206d642eca31ffec23b7e6aa76f16b8eb63"
+            url: "https://cdn.split.io/ios-suite/iOSSplitSuite_2.7.1.zip",
+            checksum: "36bea631eee7cf197290a641ebef1a91bd92622682164a8812c68726f1f2290c"
         ),
     ]
 )
